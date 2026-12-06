@@ -1,4 +1,4 @@
-import { INITIAL_SUBJECTS } from '@/lib/storage';
+import { INITIAL_SUBJECTS } from '@/lib/data';
 
 export default function SubjectsPage() {
   return (

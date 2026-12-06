@@ -2,7 +2,8 @@
 import { useEffect, useState } from 'react';
 import { useRouter } from 'next/navigation';
 import UploadForm from '@/components/UploadForm';
-import { INITIAL_SUBJECTS, getMaterials, deleteMaterial, exportMaterialsCsv, getTeacherUser, logoutTeacher } from '@/lib/storage';
+import { INITIAL_SUBJECTS } from '@/lib/data';
+import { getMaterials, deleteMaterial, exportMaterialsCsv, getTeacherUser, logoutTeacher } from '@/lib/storage';
 
 export default function TeacherPage() {
   const router = useRouter();

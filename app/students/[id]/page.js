@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { INITIAL_STUDENTS } from '@/lib/storage';
+import { INITIAL_STUDENTS } from '@/lib/data';
 
 export function generateStaticParams() {
   return INITIAL_STUDENTS.map((student) => ({ id: String(student.id) }));
