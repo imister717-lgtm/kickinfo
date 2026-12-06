@@ -1,4 +1,4 @@
-﻿'use client';
+'use client';
 import { useEffect, useState } from 'react';
 import { getMaterials } from '@/lib/storage';
 import MaterialRow from '@/components/MaterialRow';

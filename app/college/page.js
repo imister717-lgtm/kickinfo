@@ -1,4 +1,4 @@
-﻿export default function CollegePage() {
+export default function CollegePage() {
   return (
     <div className="bg-white p-6 rounded-lg border shadow-sm space-y-4">
       <h1 className="text-2xl font-bold">Сведения об образовательной организации</h1>

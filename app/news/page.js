@@ -1,4 +1,4 @@
-﻿import { INITIAL_NEWS } from '@/lib/storage';
+import { INITIAL_NEWS } from '@/lib/storage';
 import { formatDate } from '@/lib/util';
 
 export default function NewsPage() {

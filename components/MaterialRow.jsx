@@ -1,4 +1,4 @@
-﻿'use client';
+'use client';
 import { formatDate } from '@/lib/util';
 import { downloadMaterialFile } from '@/lib/storage';
 

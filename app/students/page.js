@@ -1,4 +1,4 @@
-﻿import Link from 'next/link';
+import Link from 'next/link';
 import { INITIAL_STUDENTS } from '@/lib/storage';
 
 export default function StudentsPage() {
